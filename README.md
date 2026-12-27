@@ -1,4 +1,6 @@
-# 📝 Pen2PDF
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="Pen2PDF — Documents, notes and study workflows">
+</h1>
 
 <p align="center">
 
