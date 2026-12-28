@@ -1,8 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d"><title id="t">Pen2PDF Suite</title><desc id="d">An open journal, golden fountain pen and folded corner evoke writing, study and digital document creation.</desc>
-<defs><radialGradient id="room" cx="32%" cy="54%" r="95%"><stop stop-color="#356557"/><stop offset=".62" stop-color="#1d423a"/><stop offset="1" stop-color="#102b28"/></radialGradient><linearGradient id="pageL" x1="0" y1="0" x2="1" y2=".2"><stop stop-color="#fff4cf"/><stop offset=".4" stop-color="#fff9e5"/><stop offset=".83" stop-color="#f6ebcf"/><stop offset="1" stop-color="#beaa83"/></linearGradient><linearGradient id="pageR"><stop stop-color="#c8b590"/><stop offset=".16" stop-color="#f4e5c5"/><stop offset=".36" stop-color="#fff8df"/><stop offset=".8" stop-color="#f7e7c0"/><stop offset="1" stop-color="#e3cfa3"/></linearGradient><linearGradient id="cover" x2="0" y2="1"><stop stop-color="#b87146"/><stop offset=".6" stop-color="#83452f"/><stop offset="1" stop-color="#492c2a"/></linearGradient><linearGradient id="gold"><stop stop-color="#9c632d"/><stop offset=".17" stop-color="#e7b257"/><stop offset=".37" stop-color="#fff0b7"/><stop offset=".56" stop-color="#b68639"/><stop offset=".85" stop-color="#f4d088"/><stop offset="1" stop-color="#7c4e25"/></linearGradient><linearGradient id="pen"><stop stop-color="#071e25"/><stop offset=".45" stop-color="#469291"/><stop offset=".7" stop-color="#173d3d"/><stop offset="1" stop-color="#061923"/></linearGradient><clipPath id="r"><rect width="1200" height="320" rx="20"/></clipPath></defs>
-<g clip-path="url(#r)"><rect width="1200" height="320" fill="url(#room)"/><g fill="none" stroke="#a1c4a4" stroke-opacity=".10"><circle cx="283" cy="149" r="242"/><circle cx="283" cy="149" r="229"/><circle cx="283" cy="149" r="216"/></g>
-<ellipse cx="334" cy="267" rx="298" ry="27" fill="#0b221d" opacity=".66"/>
-<g transform="translate(321 156) rotate(-9)"><path d="M-238-76Q-111-100 0-53Q120-102 235-69L248 105Q120 68 0 120Q-111 72-249 108Z" fill="url(#cover)" stroke="#b77e53" stroke-width="3"/><path d="M-230-82Q-111-108 0-62Q120-108 228-77L239 91Q118 58 0 111Q-111 62-239 100Z" fill="#d2bd98"/><path d="M-231-89Q-108-117 0-65L0 102Q-116 54-239 90Z" fill="url(#pageL)"/><path d="M0-65Q120-111 225-82L233 84Q116 52 0 102Z" fill="url(#pageR)"/><path d="M0-65V102" stroke="#aa986e" stroke-width="2"/><g stroke="#baa989" fill="none" stroke-width="1.3"><path d="M-223 85Q-112 51-2 98M-223 80Q-112 46-2 93M3 95Q111 50 225 80M3 90Q111 45 225 75"/></g><g fill="none" stroke="#8e7a57" stroke-width="2.5" stroke-linecap="round" opacity=".68"><path d="M-208-62q94-22 181 7M-209-43q96-23 183 7M-209-24q95-22 181 8M-209-5q66-15 129-2M-210 14q94-22 181 8M-210 34q84-20 160 2M22-46q87-27 181-11M22-24q88-29 183-12M22-2q88-27 178-11M23 20q70-23 150-14M23 43q84-26 180-12"/></g><path d="M112-99q39-3 113 17l2 35q-22-26-52-29Q150-95 112-99" fill="#fff9de"/><path d="M-32 94-18 124-7 114 8 121 6 101" fill="#a0473b"/></g>
-<g transform="translate(386 116) rotate(52)"><path d="M-15-98Q0-110 15-98L14 77H-14Z" fill="url(#pen)" stroke="#b1824c" stroke-width="1.2"/><rect x="-15" y="-63" width="30" height="8" fill="url(#gold)"/><rect x="-13" y="53" width="26" height="9" fill="url(#gold)"/><path d="M-13 77-9 105 0 134 9 105 13 77Z" fill="url(#gold)" stroke="#7e542b"/><circle cy="95" r="3.4" fill="#654b31"/><path d="M0 98v35" stroke="#72502f" stroke-width="1.5"/><path d="M-9-95v34" stroke="#eaca82" stroke-width="3" stroke-linecap="round"/></g>
-<path d="M562 65q37-24 63-16m-27 197q34 9 65-11" stroke="#d9be86" stroke-width="1.5" fill="none" opacity=".55"/>
-<g font-family="Georgia,serif"><text x="670" y="158" font-size="91" letter-spacing="-4" font-weight="bold" fill="#fff5d9">Pen<tspan fill="#e8c28b">2</tspan>PDF</text><text x="677" y="203" font-size="29" fill="#e8d4aa">Suite</text><text x="678" y="248" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#cfdfce">A workspace for all your study notes.</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Pen2PDF</title>
+  <desc id="d">Markdown notes become a typeset PDF with a heading and two bullet points.</desc>
+  <path fill="#fff0e9" d="M0 0h1200v300H0z"/>
+  <g font-family="Georgia, serif" fill="#45182b">
+    <text x="53" y="156" font-size="111" font-weight="bold" letter-spacing="-5">Pen<tspan fill="#c73742">2</tspan>PDF</text>
+    <text x="60" y="214" font-size="32" font-family="Arial, sans-serif">Extract, edit and export your notes</text>
+  </g>
+  <g transform="translate(732 150) rotate(-8)">
+    <rect x="-103" y="-98" width="225" height="208" rx="13" fill="#dfb5a8"/>
+    <rect x="-110" y="-105" width="225" height="208" rx="13" fill="#45182b"/>
+    <g font-family="monospace" font-size="30" fill="#fff0e9">
+      <text x="-89" y="-43" fill="#ffa595"># Notes</text>
+      <text x="-89" y="11">- Read</text><text x="-89" y="59">- Revise</text>
+    </g>
+  </g>
+  <path fill="#c73742" d="M873 139h37v-21l39 32-39 32v-21h-37z"/>
+  <g transform="translate(965 34)">
+    <path fill="#dfb5a8" d="M8 9h136l48 48v185H8z"/>
+    <path fill="white" stroke="#c73742" stroke-width="4" d="M0 0h136l48 48v185H0z"/>
+    <path fill="#c73742" d="M136 0v48h48M-12 166h117v52H-12z"/>
+    <g font-family="Arial, sans-serif" fill="#45182b">
+      <text x="19" y="59" font-size="37" font-weight="bold">Notes</text>
+      <text x="18" y="102" font-size="25">• Read</text>
+      <text x="18" y="138" font-size="25">• Revise</text>
+      <text x="12" y="204" font-size="33" font-weight="bold" fill="white">PDF</text>
+    </g>
+  </g>
+</svg>
