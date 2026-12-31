@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: If you use Pen2PDF, please cite this repository and record the commit you used.
+title: Pen2PDF
+authors:
+- given-names: Muhammad
+  family-names: Fezan
+  website: https://github.com/H0NEYP0T-466
+repository-code: https://github.com/H0NEYP0T-466/Pen2PDF
+type: software
+license: MIT
